@@ -1,0 +1,13 @@
+name = "sensor-api"
+main = "src/index.ts"
+compatibility_date = "2025-02-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sensor_db"
+database_id = "e9a56187-f049-4dcc-a673-821b4f4dbd0c"
+
+[vars]
+DEVICE_TOKEN = "raspi-gateway-token-123456"
+CLIENT_TOKEN = "client-access-token-abcdef"
+EXPO_ACCESS_TOKEN = "BURAYA_EXPO_TOKEN_GELIR" # şimdilik boş bırakabilirsin
